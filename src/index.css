@@ -1,0 +1,58 @@
+:root {
+  color-scheme: dark;
+  --bg: #060912;
+  --bg-soft: rgba(9, 12, 20, 0.72);
+  --surface: rgba(11, 15, 25, 0.74);
+  --text-primary: #f5f7fb;
+  --text-secondary: #c9d1e3;
+  --text-muted: #8d96ab;
+  --border: rgba(255, 255, 255, 0.08);
+  --accent: #8f7aff;
+  --accent-strong: #22c55e;
+  --shadow-lg: 0 24px 80px rgba(0, 0, 0, 0.36);
+  font-family:
+    'Segoe UI Variable Text',
+    'Segoe UI',
+    'Trebuchet MS',
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  background: var(--bg);
+  color: var(--text-primary);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top, rgba(122, 92, 255, 0.14), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(34, 197, 94, 0.08), transparent 28%),
+    var(--bg);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(122, 92, 255, 0.35);
+  color: #fff;
+}
+
+#root {
+  min-height: 100svh;
+}
