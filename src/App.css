@@ -101,6 +101,13 @@
   line-height: 1.7;
 }
 
+.product-form .mantine-TextInput-input,
+.product-form .mantine-Textarea-input,
+.product-form .mantine-Select-input,
+.product-form .mantine-NumberInput-input {
+  background: rgba(255, 255, 255, 0.03);
+}
+
 @media (max-width: 48em) {
   .login-page {
     padding: 16px;

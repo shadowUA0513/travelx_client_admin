@@ -1,0 +1,57 @@
+.products-hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.products-hero::after {
+  content: '';
+  position: absolute;
+  inset: auto -3rem -4rem auto;
+  width: 14rem;
+  height: 14rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(122, 92, 255, 0.28), transparent 70%);
+  pointer-events: none;
+}
+
+.products-hero__eyebrow {
+  margin-bottom: 8px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+.products-stat {
+  min-height: 120px;
+}
+
+.products-stat__label {
+  color: var(--text-muted);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.products-stat__value {
+  margin-top: 10px;
+  color: var(--text-primary);
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.products-table {
+  overflow-x: auto;
+}
+
+.products-table__sku {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.product-form {
+  max-width: 960px;
+}
+

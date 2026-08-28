@@ -4,6 +4,8 @@ import CategoriesPage from './pages/categories/CategoriesPage'
 import DashboardPage from './pages/dashboard/DashboardPage'
 import LoginPage from './pages/login/LoginPage'
 import MomentsPage from './pages/moments/MomentsPage'
+import ProductCreatePage from './pages/products/ProductCreatePage'
+import ProductEditPage from './pages/products/ProductEditPage'
 import ProductsPage from './pages/products/ProductsPage'
 import TitlesPage from './pages/titles/TitlesPage'
 import TravelPage from './pages/travel/TravelPage'
@@ -57,6 +59,8 @@ function App() {
         <Route index element={<Navigate to="/dashboard" replace />} />
         <Route path="/dashboard" element={<DashboardPage />} />
         <Route path="/products" element={<ProductsPage />} />
+        <Route path="/products/new" element={<ProductCreatePage />} />
+        <Route path="/products/:productId/edit" element={<ProductEditPage />} />
         <Route path="/categories" element={<CategoriesPage />} />
         <Route path="/workspace" element={<WorkspacePage />} />
         <Route path="/travel" element={<TravelPage />} />

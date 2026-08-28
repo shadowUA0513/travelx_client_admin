@@ -9,6 +9,10 @@ import { navigationItems, type NavigationItem } from '../data/navigation'
 import useAuthStore from '../store/useAuthStore'
 import './AdminShell.css'
 
+function matchNavigationItem(pathname: string) {
+  return navigationItems.find((item) => pathname === item.path || pathname.startsWith(`${item.path}/`)) ?? navigationItems[0]
+}
+
 function AdminShell() {
   const [mobileOpened, { toggle: toggleMobile, close: closeMobile }] = useDisclosure(false)
   const { t } = useTranslation()
@@ -22,7 +26,7 @@ function AdminShell() {
     navigate('/login', { replace: true })
   }
 
-  const currentItem: NavigationItem = navigationItems.find((item) => item.path === location.pathname) ?? navigationItems[0]
+  const currentItem: NavigationItem = matchNavigationItem(location.pathname)
 
   useEffect(() => {
     document.title = `${t(currentItem.titleKey)} | ${t('appName')}`
@@ -46,7 +50,7 @@ function AdminShell() {
                 to={item.path}
                 label={t(item.labelKey)}
                 leftSection={<Icon size={18} stroke={1.8} />}
-                active={location.pathname === item.path}
+                active={location.pathname === item.path || location.pathname.startsWith(`${item.path}/`)}
                 onClick={closeMobile}
                 className="admin-shell__nav-link"
               />
